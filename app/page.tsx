@@ -1,9 +1,5 @@
-import Image from "next/image";
+import { redirect } from 'next/navigation';
 
 export default function Home() {
-  return (
-    <div className="flex justify-center items-center h-screen">
-      Hello World
-    </div>
-  );
+  redirect('/blog');
 }
